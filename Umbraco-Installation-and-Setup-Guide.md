@@ -5,7 +5,7 @@ Choose WebMatrix Installation to install Umbraco
 
 a. The WebMatrix installation is the recommended process for this guide
 
-WebMatrix Installatiom
+WebMatrix Installation
 
 1. Go to http://www.microsoft.com/web/webmatrix/ and download WebMatrix 3 for free.
 
