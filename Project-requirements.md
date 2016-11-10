@@ -1,0 +1,49 @@
+# CMS Selection
+
+## What VTA needs in a CMS:
+
+* Open Source platform (must be FOSS, preferably on GitHub)
+    * Why FOSS?
+    * Platform longevity: even if the company or group of people who support the CMS abandon the project, VTA or others can continue to maintain and use the code.
+    * Transparency: The code base can be inspected to ensure that the code does what we want and nothing nefarious.
+    * Cost: While “free” and open source software might be free to use by anyone, that doesn’t always mean it costs nothing. There are costs associated with maintaining and getting the project running, but these costs are usually less than paying for a proprietary platform on top of hosting and customization costs.
+* The CMS project must be recent and updated regularly by the maintainers
+* Mobile-friendly - the website *must* be very easy to use and navigate on mobile devices.
+* Good langage (Java, NodeJS, Python, or C#, no PHP)
+* I18n translation support - VTA is required by law to translate critical information in different languages so that everyone using the system can understand how to use it.
+* Native site search (preferably using something like [Solr](http://lucene.apache.org/solr/), [Lucene](https://lucene.apache.org/), and [ElasticSearch](https://www.elastic.co/))
+* Easy drag-and-drop style editing for content creators. Most people at VTA who maintain the website are not programmers, so they need to be able to log into the administration area and create pages and update content without having to touch any code.
+* Ability to customize and create custom elements (slideshows, tabbed containers, social media, dynamic/javascript widgets)
+* User roles (Administrator, editor, writer, translator…)
+* Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
+* Ability to deploy to both cloud and on-prem
+
+### Problems with current SalesForce CMS website:
+
+* Closed-source
+* Very pricy
+* Unintuitive editing
+* Templates in use right now do work with mobile, but could be much better
+* Custom widgets not possible without having to contact the work out
+* Translation support is obfuscated/unclear and not being utilized currently. Right now, the website uses Google Translate.
+* Only deployable through SalesForce
+* Content structure very confusing and sprawling for first-time users
+* Search is with Google Search (no native site search)
+
+
+## How does Umbraco meet the VTA requirements?
+
+* open source code base
+* Built on C# and asp.net, which a good language and is also open source
+* Translation support with a "translator" role
+* Ability to create custom templates using the powerful [razor syntax](https://www.asp.net/web-pages/overview/getting-started/introducing-razor-syntax-c)
+* Ability to create custom elements
+* Rich user and role support
+* Drag-and-drop content editing, including custom elements
+* Deployable to on-prem with MsSQL or using Azure
+
+## Design
+
+### Other transit agency websites
+
+* [samTrans](http://www.samtrans.com/)
