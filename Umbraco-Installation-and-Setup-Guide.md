@@ -17,4 +17,4 @@ Must have Visual Studio.. MSQL SERVER 2016
 If you already have a original Umbraco database in your SQL management studio, delete it before restoring the James Phams database. 
 
 right click on the 
-![](http://imgur.com/n9asnyT)
+![screen shot](http://imgur.com/n9asnyT.jpeg)
