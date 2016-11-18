@@ -31,3 +31,5 @@ If you already have a original Umbraco database in your SQL management studio, d
 
 6. Click Ok. Then click ok.
 ![database 4](http://imgur.com/DeRMkYu.jpeg)
+
+7. The database will be restored and ready to use. 
