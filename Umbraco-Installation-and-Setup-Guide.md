@@ -28,3 +28,6 @@ If you already have a original Umbraco database in your SQL management studio, d
 
 5. Find the database file named umbraco.bak and select.
 ![database 3](http://imgur.com/hmQj3oD.jpeg)
+
+6. Click Ok. Then click ok.
+![database 4](http://imgur.com/DeRMkYu.jpeg)
