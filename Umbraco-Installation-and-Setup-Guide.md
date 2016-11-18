@@ -1,5 +1,5 @@
 1. Download GIT
-
+https://git-scm.com/
 2. Copy Link in the repository
 
 ```
@@ -13,3 +13,5 @@ git clone (paste)
 ```
 
 Must have Visual Studio.. MSQL SERVER 2016
+
+If you already have a original Umbraco database in your SQL management studio, delete it before restoring the James Phams database. 
