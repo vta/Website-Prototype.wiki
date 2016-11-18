@@ -9,7 +9,7 @@ dir
 
 cd git
 
-git clone (paste)
+git clone (paste)https://github.com/vta/Website-Prototype.git
 ```
 
 Must have Visual Studio.. MSQL SERVER 2016
