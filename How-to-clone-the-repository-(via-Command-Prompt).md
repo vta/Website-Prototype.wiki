@@ -1,0 +1,1 @@
+> Be sure to have git installed on your computer. To clone the repository using command prompt, open the command prompt in the folder where you wish to have the project. In the folder, hold _shift_ and right-click to bring up the context menu with the option _Open Command Window Here_. ![](http://i.imgur.com/3PrK22w.png)
