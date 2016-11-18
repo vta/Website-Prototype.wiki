@@ -27,3 +27,4 @@ If you already have a original Umbraco database in your SQL management studio, d
 4. Click add in Select backup device
 
 5. Find the database file named umbraco.bak and select.
+![database 3](http://imgur.com/hmQj3oD.jpeg)
