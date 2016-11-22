@@ -16,7 +16,7 @@
 * Ability to customize and create custom elements (slideshows, tabbed containers, social media, dynamic/javascript widgets)
 * User roles (Administrator, editor, writer, translator…)
 * Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
-* Ability to deploy to both cloud and on-prem
+* Ability to deploy to both cloud and on-prem, preferably [containerized](https://www.docker.com/) and deployable using [Kubernetes](http://kubernetes.io/).
 
 ### Problems with current SalesForce CMS website:
 
