@@ -12,7 +12,7 @@
 * Easy drag-and-drop style editing for content creators. Most people at VTA who maintain the website are not programmers, so they need to be able to log into the administration area and create pages and update content without having to touch any code.
 * Ability to customize and create custom elements (slideshows, tabbed containers, social media, dynamic/javascript widgets) 
 * Easily add/edit/remove UI elements according to Web Content Style Guide
-* deployable to both cloud and on-prem, preferably [containerized](https://www.docker.com/) and deployable using [Kubernetes](http://kubernetes.io/).
+* deployable to both cloud and on-prem
 * User roles (Administrator, editor, writer, translator…)
 * Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
 * "Auditing" workflow that reminds content owners to review/update content on a set frequency and submit for approval
@@ -22,6 +22,7 @@
 
 ### Nice to have/be:
 * Good langage (Java, NodeJS, Python, or C#, not PHP)
+* [containerized](https://www.docker.com/) and deployable using [Kubernetes](http://kubernetes.io/)
 
 
 ### Why [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)?
