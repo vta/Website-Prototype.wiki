@@ -4,15 +4,21 @@
 
 ### Must have/be:
 * Open Source platform (must be [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), preferably on GitHub)
--Yes, It supports github.
+       *Yes, It supports github.
 * The CMS project must be recent and updated regularly by the maintainers
-= Yes it can be maintained easily compared to the current salesforce one.
+      *Yes it can be maintained easily compared to the current salesforce one.
 * Mobile-friendly - very easy to use and navigate on mobile devices, for both content owners/creators and end users.
+     * Yes, very mobile friendly
 * I18n translation support - VTA is required by law to translate critical information in different languages so that everyone using the system can understand how to use it.
+     * Yes (https://umbraco.com/follow-us/blog-archive/2009/1/22/translation-tool-and-language-files-available/)
 * Native site search (preferably using something like [Solr](http://lucene.apache.org/solr/), [Lucene](https://lucene.apache.org/), and [ElasticSearch](https://www.elastic.co/)
+      *We are unsure if UMBRACO supports this(http://issues.umbraco.org/issue/U4-5789)
 * Standardized templates that limit what content editors/creators can change per Web Content Style Guide
+      *Yes there are many (https://our.umbraco.org/documentation/getting-started/design/templates/)
 * Easy drag-and-drop style editing for content creators. Most people at VTA who maintain the website are not programmers, so they need to be able to log into the administration area and create pages and update content without having to touch any code.- Not easy for someone who doesn't know any programming
+      * Yes you can do this in UMBRACO (http://24days.in/umbraco-cms/2014/how-to-set-up-an-umbraco-site/)
 * Ability to customize and create custom elements (slideshows, tabbed containers, social media, dynamic/javascript widgets) 
+      * Yes you can do this in UMBRACO (http://www.enkelmedia.se/blogg/2013/11/22/creating-custom-sections-in-umbraco-7-part-1.aspx)
 * Easily add/edit/remove UI elements according to Web Content Style Guide
      * Yes, UMBRACO allows for extensive add/edit/removal of UI elements by various users
 * deployable to both cloud and on-prem
