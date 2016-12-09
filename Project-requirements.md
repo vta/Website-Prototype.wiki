@@ -17,11 +17,15 @@
 * User roles (Administrator, editor, writer, translator…)
     * Yes, UMBRACO supports multiple roles
 * Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
+    * Yes (https://our.umbraco.org/projects/backoffice-extensions/workflow/)
 * "Auditing" workflow that reminds content owners to review/update content on a set frequency and submit for approval
+    * Unsure if possible in UMBRACO (https://our.umbraco.org/forum/developers/extending-umbraco/13426-Creating-a-multi-step-content-approval-workflow)
 * Public preview for content editors to share
+    * Yes (https://umbraco.com/features-for-content-editors-and-authors/preview-of-site-before-publishing/)
 * Upload/edit/caption images without leaving page edit window
     * Yes this is possible in UMBRACO
 * Easy to add GovDelivery "subscribe" box tied to matching topic code
+    * Unsure if possible in UMBRACO
 
 ### Nice to have/be:
 * Good langage (Java, NodeJS, Python, or C#, not PHP)
