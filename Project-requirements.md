@@ -8,7 +8,7 @@
 * The CMS project must be recent and updated regularly by the maintainers
        * Yes it can be maintained easily compared to the current salesforce one.
 * Mobile-friendly - very easy to use and navigate on mobile devices, for both content owners/creators and end users.
-       * Yes, very mobile friendly
+       * Yes, very mobile friendly on tablets and phones. Format pages for mobile.
 * I18n translation support - VTA is required by law to translate critical information in different languages so that everyone using the system can understand how to use it.
        * Yes (https://umbraco.com/follow-us/blog-archive/2009/1/22/translation-tool-and-language-files-available/)
 * Native site search (preferably using something like [Solr](http://lucene.apache.org/solr/), [Lucene](https://lucene.apache.org/), and [ElasticSearch](https://www.elastic.co/)
@@ -23,7 +23,7 @@
      * Yes, UMBRACO allows for extensive add/edit/removal of UI elements by various users
 * deployable to both cloud and on-prem
 * User roles (Administrator, editor, writer, translator…)
-    * Yes, UMBRACO supports multiple roles
+    * Yes, UMBRACO supports multiple roles and user responsibilities/accounts
 * Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
       Yes
 * "Auditing" workflow that reminds content owners to review/update content on a set frequency and submit for approval
