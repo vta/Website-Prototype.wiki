@@ -3,7 +3,7 @@
 ## What VTA needs in a CMS:
 
 ### Must have/be:
-* Open Source platform (must be FOSS, preferably on GitHub)
+* Open Source platform (must be [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), preferably on GitHub)
 * The CMS project must be recent and updated regularly by the maintainers
 * Mobile-friendly - very easy to use and navigate on mobile devices, for both content owners/creators and end users.
 * I18n translation support - VTA is required by law to translate critical information in different languages so that everyone using the system can understand how to use it.
