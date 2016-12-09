@@ -4,7 +4,7 @@
 
 ### Must have/be:
 * Open Source platform (must be [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), preferably on GitHub)
-        * Yes, It supports github.
+       * Yes, It supports github.
 * The CMS project must be recent and updated regularly by the maintainers
        * Yes it can be maintained easily compared to the current salesforce one.
 * Mobile-friendly - very easy to use and navigate on mobile devices, for both content owners/creators and end users.
