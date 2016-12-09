@@ -4,13 +4,13 @@
 
 ### Must have/be:
 * Open Source platform (must be [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), preferably on GitHub)
-       *Yes, It supports github.
+        *Yes, It supports github.
 * The CMS project must be recent and updated regularly by the maintainers
-      *Yes it can be maintained easily compared to the current salesforce one.
+       *Yes it can be maintained easily compared to the current salesforce one.
 * Mobile-friendly - very easy to use and navigate on mobile devices, for both content owners/creators and end users.
-     * Yes, very mobile friendly
+       * Yes, very mobile friendly
 * I18n translation support - VTA is required by law to translate critical information in different languages so that everyone using the system can understand how to use it.
-     * Yes (https://umbraco.com/follow-us/blog-archive/2009/1/22/translation-tool-and-language-files-available/)
+       * Yes (https://umbraco.com/follow-us/blog-archive/2009/1/22/translation-tool-and-language-files-available/)
 * Native site search (preferably using something like [Solr](http://lucene.apache.org/solr/), [Lucene](https://lucene.apache.org/), and [ElasticSearch](https://www.elastic.co/)
       *We are unsure if UMBRACO supports this(http://issues.umbraco.org/issue/U4-5789)
 * Standardized templates that limit what content editors/creators can change per Web Content Style Guide
@@ -30,6 +30,7 @@
 * Upload/edit/caption images without leaving page edit window
     * Yes this is possible in UMBRACO
 * Easy to add GovDelivery "subscribe" box tied to matching topic code
+    *Unsure if UMBRACO does this
 
 ### Nice to have/be:
 * Good langage (Java, NodeJS, Python, or C#, not PHP)
