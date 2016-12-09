@@ -21,7 +21,7 @@
       * Yes you can do this in UMBRACO (http://www.enkelmedia.se/blogg/2013/11/22/creating-custom-sections-in-umbraco-7-part-1.aspx)
 * Easily add/edit/remove UI elements according to Web Content Style Guide
      * Yes, UMBRACO allows for extensive add/edit/removal of UI elements by various users
-* deployable to both cloud and on-prem
+     * deployable to both cloud and on-prem
 * User roles (Administrator, editor, writer, translator…)
     * Yes, UMBRACO supports multiple roles and user responsibilities/accounts
 * Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
@@ -35,7 +35,7 @@
 * Upload/edit/caption images without leaving page edit window
     * Yes this is possible in UMBRACO
 * Easy to add GovDelivery "subscribe" box tied to matching topic code
-    *Unsure if UMBRACO does this
+    * Unsure if UMBRACO does this
 
 ### Nice to have/be:
 * Good langage (Java, NodeJS, Python, or C#, not PHP)
