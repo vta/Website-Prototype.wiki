@@ -4,7 +4,9 @@
 
 ### Must have/be:
 * Open Source platform (must be [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), preferably on GitHub)
+-Yes, It supports github.
 * The CMS project must be recent and updated regularly by the maintainers
+= Yes it can be maintained easily compared to the current salesforce one.
 * Mobile-friendly - very easy to use and navigate on mobile devices, for both content owners/creators and end users.
 * I18n translation support - VTA is required by law to translate critical information in different languages so that everyone using the system can understand how to use it.
 * Native site search (preferably using something like [Solr](http://lucene.apache.org/solr/), [Lucene](https://lucene.apache.org/), and [ElasticSearch](https://www.elastic.co/)
@@ -17,15 +19,11 @@
 * User roles (Administrator, editor, writer, translator…)
     * Yes, UMBRACO supports multiple roles
 * Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
-    * Yes (https://our.umbraco.org/projects/backoffice-extensions/workflow/)
 * "Auditing" workflow that reminds content owners to review/update content on a set frequency and submit for approval
-    * Unsure if possible in UMBRACO (https://our.umbraco.org/forum/developers/extending-umbraco/13426-Creating-a-multi-step-content-approval-workflow)
 * Public preview for content editors to share
-    * Yes (https://umbraco.com/features-for-content-editors-and-authors/preview-of-site-before-publishing/)
 * Upload/edit/caption images without leaving page edit window
     * Yes this is possible in UMBRACO
 * Easy to add GovDelivery "subscribe" box tied to matching topic code
-    * Unsure if possible in UMBRACO
 
 ### Nice to have/be:
 * Good langage (Java, NodeJS, Python, or C#, not PHP)
