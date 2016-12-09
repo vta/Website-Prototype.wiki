@@ -12,12 +12,15 @@
 * Easy drag-and-drop style editing for content creators. Most people at VTA who maintain the website are not programmers, so they need to be able to log into the administration area and create pages and update content without having to touch any code.
 * Ability to customize and create custom elements (slideshows, tabbed containers, social media, dynamic/javascript widgets) 
 * Easily add/edit/remove UI elements according to Web Content Style Guide
+Yes, UMBRACO allows for extensive add/edit/removal of UI elements by various users
 * deployable to both cloud and on-prem
 * User roles (Administrator, editor, writer, translator…)
+Yes, UMBRACO supports multiple roles
 * Content approval workflows (to allow editors to approve or reject new content that’s being added by writers)
 * "Auditing" workflow that reminds content owners to review/update content on a set frequency and submit for approval
 * Public preview for content editors to share
 * Upload/edit/caption images without leaving page edit window
+Yes this is possible in UMBRACO
 * Easy to add GovDelivery "subscribe" box tied to matching topic code
 
 ### Nice to have/be:
