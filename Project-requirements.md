@@ -11,7 +11,7 @@
 * I18n translation support - VTA is required by law to translate critical information in different languages so that everyone using the system can understand how to use it.
 * Native site search (preferably using something like [Solr](http://lucene.apache.org/solr/), [Lucene](https://lucene.apache.org/), and [ElasticSearch](https://www.elastic.co/)
 * Standardized templates that limit what content editors/creators can change per Web Content Style Guide
-* Easy drag-and-drop style editing for content creators. Most people at VTA who maintain the website are not programmers, so they need to be able to log into the administration area and create pages and update content without having to touch any code.
+* Easy drag-and-drop style editing for content creators. Most people at VTA who maintain the website are not programmers, so they need to be able to log into the administration area and create pages and update content without having to touch any code.- Not easy for someone who doesn't know any programming
 * Ability to customize and create custom elements (slideshows, tabbed containers, social media, dynamic/javascript widgets) 
 * Easily add/edit/remove UI elements according to Web Content Style Guide
      * Yes, UMBRACO allows for extensive add/edit/removal of UI elements by various users
